@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brew & Bean Cafe</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header id="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <i class="fas fa-coffee"></i> Brew & Bean
+            </a>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="reservation.html"><a href="#about">Tentang </a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#gallery">Galeri</a></li>
+                   <li><a href="#reservation">Pesan Online</a></li>
+                    <li><a href="#contact">Kontak</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    
+
+    <!-- Reservation Section -->
+    <section id="reservation" class="reservation">
+        <div class="container">
+            <h2>Pesan Online</h2>
+            <div class="reservation-content">
+                <div class="reservation-info">
+                    <h3>Reservasi Meja</h3>
+                    <div class="reservation-detail">
+                        <i class="fas fa-info-circle"></i>
+                        <div>
+                            <h4>Informasi Penting</h4>
+                            <p>Reservasi akan dikonfirmasi via email atau WhatsApp maksimal 2 jam setelah pengisian form. Mohon pastikan data yang diisi sudah benar.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="reservation-detail">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Waktu Reservasi</h4>
+                            <p>Kami menerima reservasi maksimal H-1. Untuk reservasi di hari yang sama, silakan hubungi langsung via telepon.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="reservation-detail">
+                        <i class="fas fa-user-friends"></i>
+                        <div>
+                            <h4>Kapasitas Meja</h4>
+                            <p>Untuk reservasi lebih dari 8 orang, silakan hubungi kami langsung untuk pengaturan meja khusus.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="reservation-detail">
+                        <i class="fas fa-calendar-check"></i>
+                        <div>
+                            <h4>Kebijakan Pembatalan</h4>
+                            <p>Pembatalan reservasi dapat dilakukan maksimal 3 jam sebelum waktu reservasi melalui telepon atau email.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="reservation-form">
+                    <form id="reservationForm">
+                        <div class="form-group">
+                            <label for="name">Nama Lengkap *</label>
+                            <input type="text" id="name" name="name" placeholder="Masukkan nama lengkap" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Alamat Email *</label>
+                            <input type="email" id="email" name="email" placeholder="contoh@email.com" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Nomor Telepon/HP *</label>
+                            <input type="tel" id="phone" name="phone" placeholder="0812-3456-7890" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="date">Tanggal Reservasi *</label>
+                            <input type="date" id="date" name="date" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="time">Waktu Reservasi *</label>
+                            <select id="time" name="time" required>
+                                <option value="" disabled selected>Pilih waktu</option>
+                                <option value="08:00">08:00</option>
+                                <option value="09:00">09:00</option>
+                                <option value="10:00">10:00</option>
+                                <option value="11:00">11:00</option>
+                                <option value="12:00">12:00</option>
+                                <option value="13:00">13:00</option>
+                                <option value="14:00">14:00</option>
+                                <option value="15:00">15:00</option>
+                                <option value="16:00">16:00</option>
+                                <option value="17:00">17:00</option>
+                                <option value="18:00">18:00</option>
+                                <option value="19:00">19:00</option>
+                                <option value="20:00">20:00</option>
+                                <option value="21:00">21:00</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="guests">Jumlah Orang *</label>
+                            <select id="guests" name="guests" required>
+                                <option value="" disabled selected>Pilih jumlah</option>
+                                <option value="1">1 Orang</option>
+                                <option value="2">2 Orang</option>
+                                <option value="3">3 Orang</option>
+                                <option value="4">4 Orang</option>
+                                <option value="5">5 Orang</option>
+                                <option value="6">6 Orang</option>
+                                <option value="7">7 Orang</option>
+                                <option value="8">8 Orang</option>
+                                <option value="9">Lebih dari 8 (Hubungi kami)</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="branch">Pilih Cabang *</label>
+                            <select id="branch" name="branch" required>
+                                <option value="" disabled selected>Pilih cabang</option>
+                                <option value="jakarta-selatan">Jakarta Selatan - Jl. Kopi Indah No. 123</option>
+                                <option value="jakarta-pusat">Jakarta Pusat - Jl. Aroma Kopi No. 45</option>
+                                <option value="bandung">Bandung - Jl. Kebun Kopi No. 78</option>
+                                <option value="surabaya">Surabaya - Jl. Biji Kopi No. 56</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="special-request">Permintaan Khusus</label>
+                            <textarea id="special-request" name="special-request" placeholder="Misal: Meja dekat jendela, perayaan ulang tahun, alergi makanan tertentu, dll."></textarea>
+                        </div>
+                        
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="confirmation" name="confirmation" required>
+                            <label for="confirmation">Saya menyetujui bahwa data yang saya isi adalah benar dan bersedia dikonfirmasi via telepon/email. Saya juga memahami <a href="#footer">kebijakan reservasi</a> Brew & Bean Cafe.</label>
+                        </div>
+                        
+                        <button type="submit" class="btn" style="width: 100%;">Reservasi Sekarang</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Hubungi Kami</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Kunjungi Cafe Kami</h3>
+                    <div class="contact-detail">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Alamat</h4>
+                            <p>Jalan Kopi Indah No. 123, Jakarta Selatan</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-detail">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Telepon</h4>
+                            <p>(021) 1234-5678</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-detail">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Jam Operasional</h4>
+                            <p>Senin - Minggu: 07:00 - 22:00 WIB</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-detail">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@brewnbean.com</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Kirim Pesan</h3>
+                    <form id="messageForm">
+                        <input type="text" placeholder="Nama Anda" required>
+                        <input type="email" placeholder="Email Anda" required>
+                        <input type="text" placeholder="Subjek" required>
+                        <textarea placeholder="Pesan Anda" required></textarea>
+                        <button type="submit" class="btn">Kirim Pesan</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <a href="#" class="footer-logo">
+                        <i class="fas fa-coffee"></i> Brew & Bean
+                    </a>
+                    <p>Brew & Bean Cafe menghadirkan pengalaman ngopi yang tak terlupakan dengan biji kopi pilihan dan suasana yang nyaman. Tempat terbaik untuk menikmati kopi berkualitas dan bersantai.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="
